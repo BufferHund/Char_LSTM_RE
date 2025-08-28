@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+/env/
+/venv/
+/ENV/
+/VENV/
+
+# Logs and databases
+*.log
+*.sqlite
+*.db
+
+# OS-specific
+.DS_Store
+
+# Model files
+*.pth
+*.pt
+
+# Data files
+*.csv
+*.zip
+wikitext-2/
